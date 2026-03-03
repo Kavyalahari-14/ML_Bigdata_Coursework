@@ -1,0 +1,5 @@
+model,training_time_sec
+Logistic Regression,392.07739639282227
+Random Forest,1227.988652229309
+Naive Bayes,118.27684497833252
+MLP,740.5380742549896
